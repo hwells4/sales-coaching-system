@@ -161,4 +161,3 @@ sales-coaching-system/
 - Evidence before interpretation
 - One useful coaching priority at a time
 - Safe defaults without locking the coach into Sandler
-
